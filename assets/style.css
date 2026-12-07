@@ -1146,6 +1146,99 @@ button { font-family: inherit; }
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s cubic-bezier(.2,.8,.2,1); }
 .reveal.in { opacity: 1; transform: translateY(0); }
 
+/* ==========================================================================
+   FLAGSHIP TALENT / PERSONAL BRAND SHOWCASE (Derin Karahan & Ates Demir)
+   ========================================================================== */
+.talent-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.talent-card {
+  background: linear-gradient(160deg, rgba(20, 26, 40, 0.96), rgba(9, 12, 20, 0.98));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 0.92fr 1.18fr;
+  align-items: stretch;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.talent-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.talent-card.crimson:hover { border-color: rgba(230, 57, 70, 0.55); }
+.talent-card.emerald:hover { border-color: rgba(30, 215, 134, 0.55); }
+.talent-portrait {
+  position: relative;
+  min-height: 290px;
+  background: #04060a;
+  overflow: hidden;
+}
+.talent-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  transition: transform 0.55s ease;
+}
+.talent-card:hover .talent-portrait img { transform: scale(1.04); }
+.talent-body {
+  padding: 26px 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.talent-body h3 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  line-height: 1.05;
+  margin: 4px 0 2px;
+  font-variant-numeric: lining-nums;
+}
+.talent-quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.12rem;
+  color: var(--text);
+  border-left: 2px solid var(--accent);
+  padding-left: 12px;
+  margin: 6px 0;
+}
+.talent-card.crimson .talent-quote { border-left-color: var(--crimson); }
+.talent-card.emerald .talent-quote { border-left-color: var(--emerald); }
+.talent-traits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 4px 0 6px;
+}
+.trait-chip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border);
+  color: var(--text-soft);
+}
+
+.brand-manifesto {
+  background: linear-gradient(145deg, rgba(18, 24, 38, 0.94), rgba(9, 12, 20, 0.98));
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 28px;
+  align-items: center;
+}
+.brand-manifesto-photo {
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--border-strong);
+}
+.brand-manifesto-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+
 /* Footer */
 footer {
   border-top: 1px solid var(--border);
@@ -1198,6 +1291,8 @@ footer {
   .wp-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .article-layout { grid-template-columns: 1fr; }
   .toc-box { position: static; }
+  .talent-grid { grid-template-columns: 1fr; }
+  .brand-manifesto { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -1217,7 +1312,9 @@ footer {
   .hero-rail { grid-template-columns: 1fr; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .stat-cell { border-left: 0; padding: 8px 0; border-bottom: 1px solid var(--border); }
-  .grid-3, .grid-2, .grid-4, .timeline-grid { grid-template-columns: 1fr; }
+  .grid-3, .grid-2, .grid-4, .timeline-grid, .talent-grid { grid-template-columns: 1fr; }
+  .talent-card { grid-template-columns: 1fr; }
+  .talent-portrait { min-height: 230px; }
   .wp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero-copy .btn-row { flex-direction: column; align-items: stretch; }
   .hero-copy .btn-row .btn { width: 100%; }
