@@ -1239,6 +1239,59 @@ button { font-family: inherit; }
 }
 .brand-manifesto-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
 
+/* ==========================================================================
+   FREE KIT DROP MODULES (Laur Methodology: High-Value Lead Magnets)
+   ========================================================================== */
+.kit-table-wrap {
+  margin-top: 20px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(8, 11, 18, 0.92);
+}
+.kit-row {
+  display: grid;
+  grid-template-columns: 46px 1.2fr 0.7fr 1.6fr 64px;
+  gap: 14px;
+  align-items: center;
+  padding: 13px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.9rem;
+}
+.kit-row:last-child { border-bottom: 0; }
+.kit-row.head {
+  background: rgba(255, 255, 255, 0.04);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.kit-idx { font-family: var(--font-mono); color: var(--accent); font-weight: 700; }
+.kit-score {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: var(--accent-dim);
+  color: var(--accent);
+}
+.ifab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.ifab-card {
+  background: rgba(8, 11, 18, 0.9);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+.ifab-card h4 { margin: 8px 0 6px; font-size: 1.02rem; }
+.ifab-card p { margin: 0; font-size: 0.88rem; color: var(--muted); line-height: 1.55; }
+
 /* Footer */
 footer {
   border-top: 1px solid var(--border);
@@ -1312,7 +1365,9 @@ footer {
   .hero-rail { grid-template-columns: 1fr; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .stat-cell { border-left: 0; padding: 8px 0; border-bottom: 1px solid var(--border); }
-  .grid-3, .grid-2, .grid-4, .timeline-grid, .talent-grid { grid-template-columns: 1fr; }
+  .grid-3, .grid-2, .grid-4, .timeline-grid, .talent-grid, .ifab-grid { grid-template-columns: 1fr; }
+  .kit-row { grid-template-columns: 36px 1fr 58px; }
+  .kit-row .kit-hide-sm { display: none; }
   .talent-card { grid-template-columns: 1fr; }
   .talent-portrait { min-height: 230px; }
   .wp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
