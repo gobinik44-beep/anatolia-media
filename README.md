@@ -5,7 +5,7 @@ Live Web Hub: [https://gobinik44-beep.github.io/anatolia-media/](https://gobinik
 ## 1. KARA SEANS — Derin Karahan (TR Cinema & Series Reviews, 100% Spoiler-Free)
 - **YouTube Channel:** [@KaraSeansTV](https://www.youtube.com/@KaraSeansTV?sub_confirmation=1) · **X:** [@KaraSeansTV](https://x.com/KaraSeansTV) · **Hub:** [https://gobinik44-beep.github.io/anatolia-media/kara-seans/](https://gobinik44-beep.github.io/anatolia-media/kara-seans/)
 - [La Casa de Papel Kaç Puan Hak Ediyor? (7.2/10 Spoilersız)](https://gobinik44-beep.github.io/anatolia-media/kara-seans/la-casa-de-papel-kac-puan-spoilersiz-inceleme.html) · [Watch on YouTube](https://www.youtube.com/watch?v=np_AGEyXzlo)
-- [En İyi 7 Karanlık Dizi (2026 Spoilersız Liste)](https://gobinik44-beep.github.io/anatolia-media/kara-seans/en-iyi-7-karanlik-dizi-spoilersiz-liste-2026.html) · [Watch on YouTube](https://www.youtube.com/watch?v=jBYk8NkIfWw)
+- [En İyi 7 Karanlık Dizi (2026 Spoilersız Liste)](https://gobinik44-beep.github.io/anatolia-media/kara-seans/en-iyi-7-karanlik-dizi-spoilersiz-liste-2026.html) · [Watch on YouTube](https://www.youtube.com/watch?v=EX9Oo9HwtxU)
 - [FROM İzlemeye Değer mi? (7.4/10 — 2026 Rehberi)](https://gobinik44-beep.github.io/anatolia-media/kara-seans/from-spoilersiz-inceleme.html) · [Watch on YouTube](https://www.youtube.com/watch?v=h-kPbLM4BXk)
 
 ## 2. Gol Kutusu — Ateş Demir (TR Football Tactics & IFAB VAR Analysis)
