@@ -1,0 +1,67 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Film ve dizi testi · 20 soruyu çöz | Kara Seans</title>
+<link rel="canonical" href="https://gobinik44-beep.github.io/anatolia-media/kara-seans/20-soru.html">
+<meta name="description" content="Derin Karahan ile 20 soruluk Film ve dizi testi. Dört şıktan birini seç ve puanını anında gör. TV’de izlerken telefonundan da oynayabilirsin.">
+<meta property="og:title" content="Kara Seans · 20 soruluk Film ve dizi testi">
+<meta property="og:url" content="https://gobinik44-beep.github.io/anatolia-media/kara-seans/20-soru.html">
+<meta property="og:image" content="https://i.ytimg.com/vi/JCQsp90ETlY/hqdefault.jpg">
+<style>
+*{box-sizing:border-box}body{--c:#ffbc79;background:#101319;color:#faf8f3;font:18px/1.4 system-ui,sans-serif;margin:auto;max-width:880px;padding:clamp(16px,4vw,38px)}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #383e48;padding-bottom:16px}b,a,output{color:var(--c)}a{font-size:16px}
+small{display:block;color:#bec5cf;margin-top:18px}h1{font:normal clamp(28px,4vw,44px)/1.1 Georgia,serif;margin:14px 0}
+p{margin:12px 0;color:#d3dae1}#choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+button{padding:15px;border-radius:9px;background:#202731;border:1px solid #48515e;color:inherit;font:inherit;text-align:left;cursor:pointer;min-height:54px}
+button:focus,select:focus,a:focus{outline:3px solid var(--c);outline-offset:3px}
+button:enabled:hover{border-color:var(--c)}.correct,#next{background:var(--c);color:#101319}.wrong{background:#802938}button:disabled{opacity:1;cursor:default}
+select{font:inherit;background:#101319;color:white;border:1px solid #707781;padding:8px;border-radius:6px}
+progress{width:100%;height:7px;accent-color:var(--c);margin-top:14px}#feedback{min-height:48px}
+@media(max-width:580px){#choices{grid-template-columns:1fr;gap:9px;margin:14px 0}button{padding:12px;font-size:17px}}
+</style>
+<header><a href="./">Kara Seans</a><b>Film ve dizi testi · 20 soru</b><output id="score"></output></header>
+<progress id="bar" max="20" value="0"></progress>
+<main><nav><select id="jump" aria-label="Videodaki soruya geç"></select><a id="watch" target="_blank" rel="noopener">YouTube’da izle ↗</a></nav>
+<h1 id="question"></h1><p id="hint"></p><div id="choices"></div>
+<p id="feedback" role="status"></p><button id="next" hidden>Devam →</button>
+<small>TV’de izliyorsan soru numarasını yukarıdan seç. Her doğru 1 puan. Telefonda dokun, bilgisayarda A–D tuşlarını veya yön tuşlarıyla Enter’ı kullan.</small></main>
+<script>
+const rows=[{"question": 1, "source": 1, "hint": "İkinci film. Bir çöl. Mavi gözler.", "ask": "Arrakis’te geçen ikinci film hangisi?", "comment": "Çölde suyun paradan değerli olduğu bir dünya.", "answer": "Dune: Part Two", "key": "C", "choices": ["Star Wars", "Mad Max", "Dune: Part Two", "Blade Runner 2049"], "start": 0.0, "reveal": 12.75}, {"question": 2, "source": 2, "hint": "Kimya öğretmeni. Bir takma ad.", "ask": "“Say my name” hangi diziden?", "comment": "İsim soruyor. Aslında güç gösteriyor.", "answer": "Breaking Bad", "key": "A", "choices": ["Breaking Bad", "Narcos", "Ozark", "The Sopranos"], "start": 16.25, "reveal": 13.0}, {"question": 3, "source": 3, "hint": "Tek yüz. Bir sürü soyguncu.", "ask": "Dalí maskesi hangi dizinin imzası?", "comment": "Aynı maske, farklı şehir isimleri.", "answer": "La Casa de Papel", "key": "D", "choices": ["Squid Game", "Lupin", "Prison Break", "La Casa de Papel"], "start": 32.75, "reveal": 12.458333333333334}, {"question": 4, "source": 4, "hint": "Sayı tut. Sonuncusu 456.", "ask": "Yeşil eşofmanlı yarışmacılar hangi dizide?", "comment": "456, oyuncu sayısı ve başkarakterin numarası.", "answer": "Squid Game", "key": "B", "choices": ["Alice in Borderland", "Squid Game", "All of Us Are Dead", "Parasite"], "start": 48.708333333333336, "reveal": 13.25}, {"question": 5, "source": 5, "hint": "Bir merdiven. Bir dans.", "ask": "Merdivenlerdeki dans hangi filmden?", "comment": "Yokuş aşağı inerken kendini güçlü hissediyor.", "answer": "Joker", "key": "B", "choices": ["The Dark Knight", "Joker", "Taxi Driver", "The Batman"], "start": 65.45833333333333, "reveal": 12.291666666666666}, {"question": 6, "source": 6, "hint": "Westeros • Kuzey • Stark", "ask": "“Kış geliyor” hangi dizinin parolası?", "comment": "Stark ailesinin sözü aynı zamanda bir uyarı.", "answer": "Game of Thrones", "key": "D", "choices": ["Vikings", "The Witcher", "House of the Dragon", "Game of Thrones"], "start": 81.25, "reveal": 13.375}, {"question": 7, "source": 7, "hint": "Bir topaç dönüyor.", "ask": "DiCaprio hangi Nolan filminde oynadı?", "comment": "Bir nesneyle bütün finale şüphe düşürüyor.", "answer": "Inception", "key": "A", "choices": ["Inception", "Interstellar", "Oppenheimer", "The Prestige"], "start": 98.125, "reveal": 14.0}, {"question": 8, "source": 8, "hint": "Bir kurt. Bir vadi. Bir konsey.", "ask": "Polat Alemdar’ı hangi dizide tanıdık?", "comment": "Diziyi bir de Cendere melodisiyle hatırla.", "answer": "Kurtlar Vadisi", "key": "C", "choices": ["Ezel", "İçerde", "Kurtlar Vadisi", "Çukur"], "start": 115.625, "reveal": 13.125}, {"question": 9, "source": 11, "hint": "Duvara asılan ışıklar", "ask": "Hawkins ve Ters Dünya hangi dizide?", "comment": "Joyce, Will’e ulaşmak için alfabeyi duvara yazar.", "answer": "Stranger Things", "key": "A", "choices": ["Stranger Things", "Dark", "It", "Twin Peaks"], "start": 132.25, "reveal": 13.541666666666666}, {"question": 10, "source": 12, "hint": "Ömer • Ramiz Dayı", "ask": "Dayı kime ‘yeğen’ diyordu? Hangi dizi?", "comment": "Ömer başka bir yüzle geri döner.", "answer": "Ezel", "key": "C", "choices": ["Kurtlar Vadisi", "Poyraz Karayel", "Ezel", "Behzat Ç."], "start": 149.29166666666666, "reveal": 13.916666666666666}, {"question": 11, "source": 13, "hint": "Bir araba ve bir köpek", "ask": "Emekli tetikçiyi geri döndüren film?", "comment": "Köpek eşinden kalan son hediyeydi.", "answer": "John Wick", "key": "D", "choices": ["Nobody", "The Equalizer", "Taken", "John Wick"], "start": 166.70833333333334, "reveal": 12.75}, {"question": 12, "source": 14, "hint": "Winden • 33 yıl", "ask": "Zamanın düğümlendiği Alman dizisi?", "comment": "Aynı mağara, farklı kuşakları birbirine bağlar.", "answer": "Dark", "key": "B", "choices": ["1899", "Dark", "Black Mirror", "Severance"], "start": 182.95833333333334, "reveal": 14.375}, {"question": 13, "source": 16, "hint": "Jordan Belfort • Borsa", "ask": "Hangisini Tarantino yönetmedi?", "comment": "Yönetmen Martin Scorsese.", "answer": "The Wolf of Wall Street", "key": "D", "choices": ["Pulp Fiction", "Django Unchained", "Inglourious Basterds", "The Wolf of Wall Street"], "start": 200.83333333333334, "reveal": 14.333333333333334}, {"question": 14, "source": 17, "hint": "Alev püskürten gitar", "ask": "Furiosa ve Max’in çöl yolculuğu?", "comment": "Gitarın ritmi konvoyun savaş davulu gibi.", "answer": "Mad Max: Fury Road", "key": "B", "choices": ["Dune", "Mad Max: Fury Road", "Furiosa", "Book of Eli"], "start": 218.66666666666666, "reveal": 13.083333333333334}, {"question": 15, "source": 18, "hint": "Ankara • Cinayet Büro", "ask": "Ankara’da geçen bu polisiye hangisi?", "comment": "Hayalet ve Akbaba aynı ekipte.", "answer": "Behzat Ç.", "key": "A", "choices": ["Behzat Ç.", "Kanıt", "Şahsiyet", "Masum"], "start": 235.25, "reveal": 14.083333333333334}, {"question": 16, "source": 19, "hint": "Gotham • Nirvana", "ask": "Pattinson’ın dedektif olduğu film?", "comment": "Something in the Way şehrin sesine dönüşür.", "answer": "The Batman", "key": "C", "choices": ["The Dark Knight", "Se7en", "The Batman", "Sin City"], "start": 252.83333333333334, "reveal": 14.75}, {"question": 17, "source": 21, "hint": "Albuquerque • Avukat", "ask": "Jimmy McGill hangi dizinin merkezinde?", "comment": "Saul isminin arkasındaki Jimmy’yi izliyoruz.", "answer": "Better Call Saul", "key": "B", "choices": ["Suits", "Better Call Saul", "Breaking Bad", "Fargo"], "start": 271.0833333333333, "reveal": 13.666666666666666}, {"question": 18, "source": 23, "hint": "Joel • Clementine", "ask": "Bir ilişkiyi hafızadan silen film?", "comment": "Anılar silindikçe Joel onları saklamaya çalışır.", "answer": "Eternal Sunshine", "key": "C", "choices": ["Her", "Lost in Translation", "Eternal Sunshine", "The Truman Show"], "start": 288.25, "reveal": 13.375}, {"question": 19, "source": 26, "hint": "Varşova • Chopin", "ask": "Szpilman’ın öyküsünü anlatan film?", "comment": "Bir subayın karşısında yeniden piyano çalar.", "answer": "The Pianist", "key": "A", "choices": ["The Pianist", "Schindler's List", "Life Is Beautiful", "1917"], "start": 305.125, "reveal": 15.0}, {"question": 20, "source": 29, "hint": "Toto • Alfredo", "ask": "Kesilmiş öpücükler hangi filmde?", "comment": "Sansürlenen parçalar bir veda mektubuna dönüşür.", "answer": "Cinema Paradiso", "key": "D", "choices": ["Amarcord", "La Dolce Vita", "Malèna", "Cinema Paradiso"], "start": 323.625, "reveal": 15.125}], $=id=>document.getElementById(id), key='quiz-JCQsp90ETlY', letters='ABCD'
+let i=0, picks=Array(20).fill(null)
+try{const a=JSON.parse(localStorage.getItem(key));if(Array.isArray(a)&&a.length===20&&a.every(v=>v===null||letters.includes(v)&&v.length===1))picks=a}catch(e){}
+function save(){try{localStorage.setItem(key,JSON.stringify(picks))}catch(e){}}
+function focusOn(b){b.focus({preventScroll:true})}
+function render(){
+ const done=picks.filter(Boolean).length,score=rows.filter((r,j)=>picks[j]===r.key).length
+ $('score').textContent=score+' / 20 puan';$('bar').value=done
+ $('jump').innerHTML='';rows.forEach((r,j)=>$('jump').add(new Option('Soru '+(j+1)+(picks[j]?(picks[j]===r.key?' ✓':' ×'):''),j)))
+ $('jump').value=i;$('choices').innerHTML=''
+ const r=rows[i],chosen=picks[i]
+ $('watch').href='https://youtu.be/JCQsp90ETlY?t='+Math.floor(r.start)
+ $('question').textContent=r.ask;$('hint').textContent=r.hint
+ r.choices.forEach((v,j)=>{
+   const b=document.createElement('button'),letter=letters[j];b.textContent=letter+'　'+v
+   if(chosen){b.disabled=true;if(letter===r.key)b.className='correct';else if(letter===chosen)b.className='wrong'}
+   b.onclick=()=>{if(picks[i])return;picks[i]=letter;save();render();focusOn($('next'))}
+   $('choices').appendChild(b)
+ })
+ $('feedback').textContent=chosen?((chosen===r.key?'Doğru! ':'Doğru cevap '+r.answer+'. ')+r.comment):done+' / 20 soru yanıtlandı'
+ $('next').hidden=!chosen;$('next').textContent=done===20?'Sonucu gör →':'Sonraki soru →'
+}
+function move(n){i=n;render();focusOn(picks[i]?$('next'):$('choices').firstChild)}
+$('jump').onchange=e=>move(+e.target.value)
+$('next').onclick=()=>{
+ if(i===20){picks.fill(null);save();move(0);return}
+ for(let k=1;k<=20;k++){const n=(i+k)%20;if(!picks[n]){move(n);return}}
+ i=20;$('question').textContent='Test tamamlandı';$('hint').textContent=$('score').textContent;$('choices').innerHTML=''
+ $('feedback').textContent=rows.map((r,j)=>picks[j]===r.key?'':(j+1)+'. '+r.answer).filter(Boolean).join(' · ')||'Hepsi doğru!'
+ $('next').textContent='Yeniden oyna';focusOn($('next'))
+}
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target===$('jump')||i===20||picks[i])return
+ const list=Array.from($('choices').children),j=list.indexOf(document.activeElement),l=letters.indexOf(e.key.toUpperCase())
+ if(l>=0&&!e.repeat){e.preventDefault();list[l].click();return}
+ const step=matchMedia('(max-width:580px)').matches?1:2,d={ArrowLeft:-1,ArrowRight:1,ArrowUp:-step,ArrowDown:step}[e.key]
+ if(d){e.preventDefault();focusOn(list[j<0?0:(j+d+4)%4])}
+})
+move(Math.max(0,picks.indexOf(null)))
+</script></html>
